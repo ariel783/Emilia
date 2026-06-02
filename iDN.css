@@ -1,0 +1,5 @@
+body{
+background: #c322a8;
+background: linear-gradient(0deg, rgba(195, 34, 168, 1) 8%, rgba(66, 135, 192, 1) 15%, rgba(118, 190, 129, 1) 51%, rgba(225, 150, 64, 1) 87%, rgba(253, 45, 45, 1) 100%);
+}
+button {padding: 20px ; border-radius: 30px;}
